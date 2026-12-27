@@ -12,7 +12,7 @@
 #menuFullscreen{width:100%;margin:0 0 10px;min-height:44px}#toolbar{flex-shrink:0}#playerHud{flex-shrink:0}#rivals{min-width:0;overflow-x:auto;pointer-events:auto;justify-content:flex-start;scrollbar-width:thin}#fullscreenNotice{position:fixed;z-index:40;left:50%;top:max(12px,env(safe-area-inset-top));transform:translateX(-50%);width:min(440px,calc(100% - 24px));padding:14px 48px 14px 16px;font-size:14px;line-height:1.45}#fullscreenNotice button{position:absolute;top:3px;right:3px;width:40px;height:40px;background:transparent;border:0;font-size:24px}#hud{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}#powers{margin-right:env(safe-area-inset-right);margin-bottom:env(safe-area-inset-bottom)}#stick{margin-left:env(safe-area-inset-left);margin-bottom:env(safe-area-inset-bottom)}#menu{padding-bottom:max(24px,env(safe-area-inset-bottom))}@media(pointer:coarse){#toolbar button{width:44px;height:44px}#toolbar{gap:4px}}
 #partyHelp{font-size:12px;line-height:1.45;color:#c3d6e8}.partySetupCard{padding:12px;margin:12px 0;border:1px solid var(--seat);border-radius:14px}.partySetupCard b{display:block;color:var(--seat);font-size:13px;margin-bottom:8px}.partySetupCard .row{margin-bottom:7px}.partySetupCard input[type=color]{width:50px;flex:none;padding:4px}.partySetupCard select{margin-top:5px;font-size:13px}#partyControls{position:fixed;inset:0;pointer-events:none;z-index:5;touch-action:none}.corner{position:absolute;width:230px;padding:7px;border:1px solid var(--seat);border-radius:16px;background:#0d1b32b8;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none}.corner[data-seat="0"]{left:max(8px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom))}.corner[data-seat="1"]{right:max(8px,env(safe-area-inset-right));bottom:max(8px,env(safe-area-inset-bottom))}.corner[data-seat="2"]{left:max(8px,env(safe-area-inset-left));top:max(8px,env(safe-area-inset-top))}.corner[data-seat="3"]{right:max(8px,env(safe-area-inset-right));top:max(8px,env(safe-area-inset-top))}.cornerHead{display:flex;gap:6px;align-items:center;font-size:11px;color:var(--seat)}.cornerHead b{max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cornerHead .health{flex:1;margin:0;height:5px}.cornerHead .health i{background:var(--seat)}.cornerStatus{font-size:10px;height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e3edf8}.cornerBody{display:grid;grid-template-columns:72px 1fr;gap:7px;align-items:center}.partyJoy{width:72px;height:72px;position:relative;border-radius:50%;border:2px solid var(--seat);background:#ffffff14;touch-action:none}.partyKnob{position:absolute;left:19px;top:19px;width:30px;height:30px;border-radius:50%;background:var(--seat);opacity:.7;pointer-events:none}.cornerButtons{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.cornerButtons button{padding:3px 1px;min-height:44px;min-width:0;border:1px solid #ffffff50;border-radius:11px;background:#152b49e8;font-size:10px;font-weight:bold;touch-action:none}.cornerButtons button[data-action=power]{border-color:var(--seat)}.cornerButtons button:disabled{opacity:.35}.corner.out .partyJoy{opacity:.3;pointer-events:none}.corner.out .cornerStatus{color:#ffb6a6}body.party #playerHud,body.party #rivals,body.party #collection,body.party #controls,body.party #capture{display:none!important}body.party #hud{position:fixed;inset:max(8px,env(safe-area-inset-top)) auto auto 50%;transform:translateX(-50%);padding:0;z-index:7}body.party #zoom{display:none}body.party #objective{top:62px;font-size:10px;max-width:30%;white-space:normal;text-align:center;z-index:4}body.party #toast{top:50%;z-index:4}#modal{z-index:20}@media(max-width:550px) and (orientation:portrait){.corner{width:calc(50% - 12px);padding:5px}.cornerBody{grid-template-columns:52px 1fr;gap:4px}.partyJoy{width:52px;height:52px}.partyKnob{left:10px;top:10px;transform:scale(.8)}.cornerButtons{grid-template-columns:repeat(2,1fr)}.cornerHead b{max-width:90px;font-size:10px}body.party #hud{top:max(194px,24%);}body.party #objective{top:max(246px,31%);max-width:70%;}body.party #toast{top:72%;}}
 @media(max-width:1000px) and (orientation:landscape){.corner{width:210px}.cornerBody{grid-template-columns:60px 1fr}.partyJoy{width:60px;height:60px}.partyKnob{left:13px;top:13px}.cornerButtons button{font-size:9px}}
-</style><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Лига героев"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><script>window.__APP_VER="5ed6ba823e65";</script></head><body>
+</style><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Лига героев"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><script>window.__APP_VER="117b18db80d7";</script></head><body>
 <main id="menu" class="panel"><header><small>МАРКО ГЕЙМС · НОВАЯ ИГРА</small><h1>ЛИГА<br>СУПЕРГЕРОЕВ</h1><p>Супергерои на арене</p></header><button id="menuFullscreen" class="secondary" data-fullscreen aria-pressed="false">⛶ На весь экран</button>
 <label class="label" for="playerCount">Игроки на одном устройстве</label><select id="playerCount"><option value="1">Один игрок</option><option value="2">2 игрока</option><option value="3">3 игрока</option><option value="4">4 игрока</option></select><p id="partyHelp" class="hide">Общая арена, управление по углам. На телефоне удобнее повернуть экран горизонтально.</p><label class="label" for="heroName">Твой герой · игрок 1</label><input id="heroName" maxlength="18" value="Искра" aria-label="Имя супергероя">
 <label class="label">Костюм и внешность</label><div class="row" id="suits"><button class="pick on" data-suit="0">Классика</button><button class="pick" data-suit="1">Броня</button><button class="pick" data-suit="2">Стремительный</button></div><div class="row" style="margin-top:8px"><select id="mask" aria-label="Маска"><option value="0">Маска</option><option value="1">Визор</option><option value="2">Без маски</option></select><select id="cape" aria-label="Плащ"><option value="1">С плащом</option><option value="0">Без плаща</option></select><select id="skin" aria-label="Тон кожи"><option value="#d5a77f">Светлый</option><option value="#996441">Смуглый</option><option value="#593b30">Тёмный</option></select></div>
@@ -316,6 +316,121 @@ function fadeClone(c,dt){
  c.parts.ring.visible=f.phase<.28;
 }
 
+// Отдельные шарниры оставляют стопы у земли, а лицо поворачивают по ходу движения.
+function rigSprint(root,p,headParts){
+ function joint(parent,items,y){
+  const node=new THREE.Group();
+  node.position.y=y;parent.add(node);
+  for(const item of items){node.add(item);item.position.y-=y}
+  return node;
+ }
+ const pivot=joint(root,root.children.filter(o=>!p.legs.includes(o)),.91);
+ const neck=joint(pivot,headParts,1.92-.91);
+ const knees=p.legs.map(leg=>joint(leg,leg.children.slice(1),-.45));
+ const feet=knees.map(knee=>joint(knee,[knee.children[2]],-.35));
+ p.run={pivot,neck,knees,feet,amount:0,phase:0,x:null,z:null};
+}
+// Голубой след помнит траекторию. Все пять полос рисуются одним мешем.
+function speedRibbons(root){
+ const N=32, tracks=5,geo=new THREE.BufferGeometry(),indices=[];
+ const xyz=new THREE.BufferAttribute(new Float32Array(N*tracks*2*3),3).setUsage(THREE.DynamicDrawUsage);
+ const uv=new THREE.BufferAttribute(new Float32Array(N*tracks*2*2),2).setUsage(THREE.DynamicDrawUsage);
+ geo.setAttribute('position',xyz);geo.setAttribute('uv',uv);
+ for(let j=0;j<tracks;j++)for(let i=1;i<N;i++){
+  const n=2*(j*N+i);indices.push(n-2,n-1,n,n-1,n+1,n);
+ }
+ geo.setIndex(indices);
+ const shader=new THREE.ShaderMaterial({
+  transparent:true,blending:THREE.AdditiveBlending,side:THREE.DoubleSide,depthWrite:false,
+  vertexShader:`varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+  fragmentShader:`varying vec2 v;void main(){
+    float d=abs(v.y);
+    float edge=1.-smoothstep(.0,1.,d);
+    vec3 col=mix(vec3(.015,.22,1.),vec3(.39,.98,1.),exp(-44.*d*d));
+    gl_FragColor=vec4(col,edge*edge*v.x);
+   }`
+ });
+ const mesh=new THREE.Mesh(geo,shader);mesh.frustumCulled=false;mesh.renderOrder=2;
+ root.add(mesh);
+ const history=Array.from({length:N},()=>({age:1,points:Array.from({length:tracks},()=>new THREE.Vector3())}));
+ return {mesh,history,xyz,uv};
+}
+function drawSprint(a,r,step,gain){
+ if(!r.trail&&!gain)return;
+ if(!r.trail)r.trail=speedRibbons(a.g);
+ const {mesh,history,xyz,uv}=r.trail;
+ mesh.material.transparent=true;
+ if(!step)return;
+ for(const f of history)f.age+=step;
+ if(gain){
+  const f=history.pop();history.unshift(f);
+  f.age=0;f.gain=gain;
+  const dx=Math.cos(a.heading),dz=-Math.sin(a.heading);
+  f.points[0].set(a.x,a.y+1.17,a.z);
+  for(let j=0;j<2;j++){
+   const off=j===0?-.44:.44;
+   f.points[j+1].set(a.x+dx*off,a.y+(j===0?1.39:.88),a.z+dz*off);
+   r.feet[j].getWorldPosition(f.points[j+3]);
+  }
+ }
+ if(history[0].age>.34){mesh.visible=false;return}
+ mesh.visible=true;
+ for(let j=0;j<5;j++){
+  const ttl=j>=3?.137:j===0?.34:.266;
+  const width=j>=3?.123:j===0?.215:.098;
+  let last=history[0];
+  for(let i=0;i<history.length;i++){
+   const f=history[i],k=Math.max(0,1-f.age/ttl);
+   if(k>0)last=f;
+   const point=last.points[j],n=2*(j*history.length+i);
+   const h=width*Math.sqrt(k),v=k*(last.gain||0);
+   xyz.setXYZ(n,point.x,point.y+h,point.z);
+   xyz.setXYZ(n+1,point.x,point.y-h,point.z);
+   uv.setXY(n,v,-1);uv.setXY(n+1,v,1);
+  }
+ }
+ xyz.needsUpdate=uv.needsUpdate=true;
+}
+function sprintPose(a,dt){
+ const p=a.parts,r=p.run;
+ const step=state==='paused'||actorTimeScale(a)===0?0:dt*(a===player?actorTimeScale(a):1);
+ const dist=r.x===null?0:Math.hypot(a.x-r.x,a.z-r.z);
+ r.x=a.x;r.z=a.z;
+ if(dist>1.8&&r.trail)for(const f of r.trail.history)f.age=1;
+ const running=state==='play'&&a.power==='speed'&&a.active>0&&a.moving&&!a.root&&!a.held&&!a.stripped&&dist>1e-5&&dist<1.8;
+ if(!running&&!r.amount&&!r.trail)return;
+ if(step){
+  r.amount=a.held||a.stripped?0:THREE.MathUtils.clamp(r.amount+(running?8:-9)*step,0,1);
+  if(running)r.phase=(r.phase+Math.min(dist/2.5,step*5.25))%1;
+ }
+ const t=THREE.MathUtils.smoothstep(r.amount,0,1),phase=r.phase;
+ const air=Math.min(1,a.jumpY*4);
+ const bob=-.105-.048*Math.cos(4*Math.PI*(phase-.145));
+ const height=.91+t*bob,lean=t*(.80-.27*air);
+ r.pivot.position.y=height;r.pivot.rotation.x=lean;r.neck.rotation.x=-lean*.87;
+ if(p.cape)p.cape.rotation.x+=t*.76;
+ for(let i=0;i<2;i++){
+  const s=(phase+i*.5)%1,arm=p.arms[i],leg=p.legs[i];
+  if(a.anim<=0&&!a.channel)arm.rotation.x+=(.89+.12*Math.sin(s*6.283)-arm.rotation.x)*t;
+  else arm.rotation.x-=lean;
+  arm.rotation.z=(i?1:-1)*t*.20;
+  // Две фазы шага: опора и перенос пятки под согнутым коленом.
+  const u=Math.max(0,(s-.3)/.7);
+  const ahead=u===0?.375-2.5*s:-.375*Math.cos(Math.PI*u)-.30*Math.sin(2*Math.PI*u);
+  const lift=.48*Math.sin(Math.PI*u)**1.4;
+  const z=ahead*(1-air)+(i?.42:-.52)*air;
+  const down=height-.135-lift*(1-air)-air*(i?.46:.31);
+  const len=clamp(Math.hypot(z,down),.105,.7999);
+  const thigh=-Math.atan2(z,down)-Math.acos(clamp((len*len+.08)/(.9*len),-1,1));
+  const knee=Math.acos(clamp((len*len-.325)/.315,-1,1));
+  leg.position.y=height;
+  leg.rotation.x+=(thigh-leg.rotation.x)*t;
+  r.knees[i].rotation.x=knee*t;
+  r.feet[i].rotation.x=(.78*Math.sin(Math.PI*u)-thigh-knee)*t;
+ }
+ drawSprint(a,r,step,running?t:0);
+}
+
 function makeHero(cfg){
 const g=new THREE.Group();actorsGroup.add(g);const suit=mat(cfg.color,{roughness:.35,metalness:.25}),dark=mat('#14213a',{roughness:.3,metalness:.35}),skin=mat(cfg.skin,{roughness:.55}),glow=mat(POWERS[cfg.power].color,{emissive:POWERS[cfg.power].color,emissiveIntensity:1.1}),trim=mat('#d7e8f4',{metalness:.65,roughness:.25}),parts={};
 function ell(rx,ry,rz,m,x,y,z,parent=g){const o=sphere(1,m,x,y,z,parent);o.scale.set(rx,ry,rz);return o}
@@ -335,11 +450,11 @@ const fringe=ell(.22,.10,.10,hairMat,-.075,2.46,.27);fringe.rotation.z=-.25;
 if(+cfg.mask!==2){const m=+cfg.mask===1?glow:dark;for(const side of [-1,1]){const mask=ell(.16,.095,.075,m,side*.15,2.25,.285);if(+cfg.mask===1)mask.scale.y*=.9;}box(.1,.085,.05,m,0,2.25,.322,g)}
 for(const side of [-1,1]){ell(.066,.043,.018,shared.white.clone(),side*.14,2.25,.355);ell(.022,.032,.012,dark,side*.14,2.25,.372)}ell(.055,.075,.05,skin,0,2.16,.31);
 const mouth=mesh(new THREE.TorusGeometry(.065,.008,4,12,Math.PI*.65),dark,0,2.057,.267,g);mouth.rotation.z=Math.PI*1.17;
-const plate=ell(.2,.22,.07,dark,0,1.55,.3);const emblem=mesh(new THREE.OctahedronGeometry(.145),glow,0,1.56,.375,g);emblem.scale.set(.9,1.3,.32);
+const headParts=g.children.slice(1);const plate=ell(.2,.22,.07,dark,0,1.55,.3);const emblem=mesh(new THREE.OctahedronGeometry(.145),glow,0,1.56,.375,g);emblem.scale.set(.9,1.3,.32);
 const armor=dark.clone();parts.arms=[];parts.legs=[];for(const side of [-1,1]){const arm=new THREE.Group();arm.position.set(side*.48*broad,1.7,0);torso.add(arm);ell(.205,.22,.22,suit,0,-.04,0,arm);ell(.145,.26,.15,suit,side*.025,-.27,0,arm);ell(.16,.21,.17,armor,side*.045,-.53,.015,arm);const cuff=cyl(.165,.16,.08,trim,side*.045,-.65,.015,arm);const hand=ell(.17,.18,.17,armor,side*.045,-.76,.04,arm);ell(.065,.10,.08,armor,-side*.09,-.71,.13,arm);if(cfg.suit===1){const shoulder=ell(.27,.18,.25,trim,0,.04,0,arm);ell(.12,.06,.12,glow,0,.18,0,arm)}parts.arms.push(arm);
 const leg=new THREE.Group();leg.position.set(side*.22,.91,0);g.add(leg);ell(.17,.29,.19,suit,0,-.22,0,leg);ell(.16,.12,.17,armor,0,-.45,.02,leg);ell(.18,.22,.19,armor,0,-.61,0,leg);ell(.18,.13,.28,armor,0,-.8,.09,leg);const bootTrim=cyl(.18,.18,.06,trim,0,-.49,0,leg);parts.legs.push(leg)}
 if(cfg.cape){const geo=new THREE.BufferGeometry(),verts=[],indices=[];const rows=10,cols=10;for(let j=0;j<=rows;j++)for(let i=0;i<=cols;i++){const u=i/cols,v=j/rows;verts.push((u-.5)*(.65+v*.45),-v*1.5,-.05-v*.22+Math.cos(u*Math.PI*4)*v*.045)}for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const k=j*(cols+1)+i;indices.push(k,k+1,k+cols+1,k+1,k+cols+2,k+cols+1)}geo.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));geo.setIndex(indices);geo.computeVertexNormals();const cape=mesh(geo,mat(cfg.color,{side:THREE.DoubleSide,roughness:.65}),0,1.8,-.25,g);parts.cape=cape;parts.capeBase=Float32Array.from(verts);for(const side of [-1,1])sphere(.07,trim,side*.28,1.78,-.2,g)}
-const ring=mesh(new THREE.TorusGeometry(.67,.023,6,48),glow,0,.05,0,g);ring.rotation.x=Math.PI/2;
+rigSprint(g,parts,headParts);const ring=mesh(new THREE.TorusGeometry(.67,.023,6,48),glow,0,.05,0,g);ring.rotation.x=Math.PI/2;
 const aura=sphere(.93,mat(POWERS[cfg.power].color,{transparent:true,opacity:.08,wireframe:false,depthWrite:false,emissive:POWERS[cfg.power].color,emissiveIntensity:.6}),0,1.25,0,g);aura.scale.y=1.5;aura.visible=false;parts.aura=aura;parts.glow=glow;parts.suit=suit;parts.ring=ring;prepareAbsorption(parts,suit,trim,armor);
 
 return {g,parts,cfg:{...cfg},x:0,z:0,y:0,heading:0,hp:100,maxHp:100,power:cfg.power,ownedPowers:[cfg.power],capturedHeroes:[],charge:0,lostPower:null,stealRetry:0,aiSwitchAt:0,aiTarget:null,cooldowns:{},receiveGlow:0,cd:0,attackCd:0,active:0,root:0,slow:0,vx:0,vz:0,hit:0,anim:0,dead:false,stripped:false,held:false,invisible:false,flying:false,sizeMode:0,baseY:0,jumpY:0,jumpV:0,big:1,shield:false,vortexCd:0,slowTimeCd:0,heldBox:null,emotion:0,aiWait:1,channel:null};}
@@ -815,9 +930,9 @@ function ai(a,dt){
  }else{dx=Math.sin(time*.6+a.z);dz=Math.cos(time*.5+a.x)}
  move(a,dx,dz,dt);
 }
-function animate(a,dt){const g=a.g;g.position.set(a.x,a.y,a.z);g.rotation.y=a.heading;g.scale.setScalar(a.big);if(a.parts.dome)a.parts.dome.visible=false;if(a.dead){a.parts.ring.visible=a.parts.aura.visible=false;g.rotation.z+=(Math.PI/2-g.rotation.z)*Math.min(1,dt*6);return}g.rotation.z=0;const gait=actorTimeScale(a)===0?0:a.ownedPowers.includes('steal')&&!a.flying?Math.sin(time*2.8)*.08:a.moving?Math.sin(time*(a.power==='speed'&&a.active>0?25:12))*.65:Math.sin(time*2)*.025;a.parts.legs.forEach((p,i)=>p.rotation.x=(i?1:-1)*gait);a.parts.arms.forEach((p,i)=>{p.rotation.x=(i?-1:1)*gait*.8;p.scale.set(1,a.power==='muscle'&&a.active>0?1.25:1,1);if(a.anim>0||a.channel){p.rotation.x=-Math.PI/2;p.scale.y=a.power==='stretch'&&a.anim>0?3:1}});if(a.parts.cape){a.parts.cape.rotation.x=-.12-Math.abs(gait)*.22;const pos=a.parts.cape.geometry.attributes.position,base=a.parts.capeBase;for(let i=0;i<pos.count;i++){const v=-base[i*3+1]/1.5;pos.array[i*3+2]=base[i*3+2]+Math.sin(time*5+v*5+base[i*3]*4)*v*.055}pos.needsUpdate=true;}
-const radiant=charged(a)||wonRainbow&&a===roundWinner;a.parts.ring.visible=!radiant&&!a.stripped;const donorChannel=a.held?[player,...bots].find(h=>h?.channel?.target===a)?.channel:null;const outgoing=donorChannel?clamp(donorChannel.progress/2,0,1):0;const incoming=a.channel?clamp(a.channel.progress/2,0,1):0;tintCapturedSuit(a,incoming);const aura=a.parts.aura;aura.visible=a.receiveGlow>0||!!a.channel||a.sizeMode!==0||a.shield||a.held||a.active>0&&!a.invisible||a.heldBox||radiant;const color=radiant?new THREE.Color().setHSL(time*.3%1,1,.6):new THREE.Color(POWERS[a.power].color);if(a.channel)color.lerp(new THREE.Color(POWERS[a.channel.target.power].color),THREE.MathUtils.smoothstep(incoming,0,.3));a.parts.glow.color.copy(color);a.parts.glow.emissive.copy(color).multiplyScalar(a.stripped?0:.8*(1-outgoing));if(a.stripped)a.parts.glow.color.set('#7b8594');aura.material.color.copy(color);aura.material.emissive.copy(color);aura.material.opacity=radiant?.25:a.held?(a.shield?.25:.3)*(1-outgoing):a.channel?.05+incoming*.25:a.receiveGlow>0?.16+Math.sin(time*18)*.04:a.shield?.25:.09;aura.rotation.y=time;aura.scale.setScalar(a.held?1.05+Math.sin(time*20)*.05:1);aura.scale.y=1.35;if(a.shield)aura.scale.set(1.42,1.7,1.42).multiplyScalar(1-.48*outgoing);g.traverse(o=>{if(o.isMesh&&o!==aura){o.material.transparent=a.invisible;o.material.opacity=a.invisible?.18:1}});posePowerLoss(a,outgoing);if(a.isClone)fadeClone(a,dt);a.parts.body.material.emissive.set(a.hit>0?'#ffffff':'#000000');if(a.held)a.parts.body.material.emissive.copy(color).multiplyScalar(.7*(1-outgoing));else if(a.channel||a.receiveGlow>0)a.parts.body.material.emissive.copy(color).multiplyScalar(a.channel?incoming*.19:.24);if(radiant){a.parts.body.material.emissive.copy(color).multiplyScalar(.45);if(frame%4===0)burst(a.x+(Math.random()-.5)*2,Math.random()*2,a.z+(Math.random()-.5)*2,color,1)}
-if(a.power==='speed'&&a.active>0&&a.moving&&frame%5===0)burst(a.x,.2,a.z,POWERS.speed.color,2);}
+function animate(a,dt){const g=a.g;g.position.set(a.x,a.y,a.z);g.rotation.y=a.heading;g.scale.setScalar(a.big);if(a.parts.dome)a.parts.dome.visible=false;if(a.dead){if(a.parts.run.trail)a.parts.run.trail.mesh.visible=false;a.parts.ring.visible=a.parts.aura.visible=false;g.rotation.z+=(Math.PI/2-g.rotation.z)*Math.min(1,dt*6);return}g.rotation.z=0;const gait=actorTimeScale(a)===0?0:a.ownedPowers.includes('steal')&&!a.flying?Math.sin(time*2.8)*.08:a.moving?Math.sin(time*(a.power==='speed'&&a.active>0?25:12))*.65:Math.sin(time*2)*.025;a.parts.legs.forEach((p,i)=>p.rotation.x=(i?1:-1)*gait);a.parts.arms.forEach((p,i)=>{p.rotation.x=(i?-1:1)*gait*.8;p.scale.set(1,a.power==='muscle'&&a.active>0?1.25:1,1);if(a.anim>0||a.channel){p.rotation.x=-Math.PI/2;p.scale.y=a.power==='stretch'&&a.anim>0?3:1}});if(a.parts.cape){a.parts.cape.rotation.x=-.12-Math.abs(gait)*.22;const pos=a.parts.cape.geometry.attributes.position,base=a.parts.capeBase;for(let i=0;i<pos.count;i++){const v=-base[i*3+1]/1.5;pos.array[i*3+2]=base[i*3+2]+Math.sin(time*5+v*5+base[i*3]*4)*v*.055}pos.needsUpdate=true;}
+const radiant=charged(a)||wonRainbow&&a===roundWinner;a.parts.ring.visible=!radiant&&!a.stripped;const donorChannel=a.held?[player,...bots].find(h=>h?.channel?.target===a)?.channel:null;const outgoing=donorChannel?clamp(donorChannel.progress/2,0,1):0;const incoming=a.channel?clamp(a.channel.progress/2,0,1):0;tintCapturedSuit(a,incoming);const aura=a.parts.aura;aura.visible=a.receiveGlow>0||!!a.channel||a.sizeMode!==0||a.shield||a.held||a.active>0&&!a.invisible&&a.power!=='speed'||a.heldBox||radiant;const color=radiant?new THREE.Color().setHSL(time*.3%1,1,.6):new THREE.Color(POWERS[a.power].color);if(a.channel)color.lerp(new THREE.Color(POWERS[a.channel.target.power].color),THREE.MathUtils.smoothstep(incoming,0,.3));a.parts.glow.color.copy(color);a.parts.glow.emissive.copy(color).multiplyScalar(a.stripped?0:.8*(1-outgoing));if(a.stripped)a.parts.glow.color.set('#7b8594');aura.material.color.copy(color);aura.material.emissive.copy(color);aura.material.opacity=radiant?.25:a.held?(a.shield?.25:.3)*(1-outgoing):a.channel?.05+incoming*.25:a.receiveGlow>0?.16+Math.sin(time*18)*.04:a.shield?.25:.09;aura.rotation.y=time;aura.scale.setScalar(a.held?1.05+Math.sin(time*20)*.05:1);aura.scale.y=1.35;if(a.shield)aura.scale.set(1.42,1.7,1.42).multiplyScalar(1-.48*outgoing);g.traverse(o=>{if(o.isMesh&&o!==aura){o.material.transparent=a.invisible;o.material.opacity=a.invisible?.18:1}});posePowerLoss(a,outgoing);if(a.isClone)fadeClone(a,dt);a.parts.body.material.emissive.set(a.hit>0?'#ffffff':'#000000');if(a.held)a.parts.body.material.emissive.copy(color).multiplyScalar(.7*(1-outgoing));else if(a.channel||a.receiveGlow>0)a.parts.body.material.emissive.copy(color).multiplyScalar(a.channel?incoming*.19:.24);if(radiant){a.parts.body.material.emissive.copy(color).multiplyScalar(.45);if(frame%4===0)burst(a.x+(Math.random()-.5)*2,Math.random()*2,a.z+(Math.random()-.5)*2,color,1)}
+sprintPose(a,dt);}
 function update(dt){time+=dt;frame++;if(time>toastUntil)$('toast').classList.add('hide');if(state==='play'){if(timeField){for(const hero of transfers.keys())if(actorTimeScale(hero)===0)stopTransfer(hero);timeField.left-=dt;if(timeField.left<=0||timeField.owner.dead||timeField.owner.stripped)timeField=null}const playerDt=dt*actorTimeScale(player);if(playerDt>0)tickActor(player,playerDt);for(const b of bots){const step=dt*actorTimeScale(b);if(step>0)tickActor(b,step);if(state!=='play')return;}if(localGame()){for(const a of localPlayers){const dtHuman=dt*actorTimeScale(a);if(dtHuman>0&&!a.dead){const input=partyInputs[a.seat],km=partyKeys[a.seat];move(a,input.x+(keys[km.right]?1:0)-(keys[km.left]?1:0),input.z+(keys[km.down]?1:0)-(keys[km.up]?1:0),dtHuman);if(keys[km.attack])punch(a);}}}const dx=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+stick.x,dz=(keys.KeyS||keys.ArrowDown?1:0)-(keys.KeyW||keys.ArrowUp?1:0)+stick.z;if(playerDt>0&&!localGame()){move(player,dx,dz,playerDt);if(keys.Space)punch(player)}for(const b of bots){const step=dt*actorTimeScale(b);if(step>0)ai(b,step)}updateClones(dt);
 // Characters do not stack; displacement also interrupts a long-range grab.
 const all=[player,...bots,...clones].filter(a=>!a.dead);for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++){const a=all[i],b=all[j],d=dist(a,b);if(d<.95&&d>.001&&Math.abs(a.y-b.y)<1&&!a.held&&!b.held){const x=(a.x-b.x)/d*(.95-d)*.5,z=(a.z-b.z)/d*(.95-d)*.5;a.x+=x;a.z+=z;b.x-=x;b.z-=z;collide(a);collide(b)}}
